@@ -1,4 +1,3 @@
-```markdown
 ## Hi, I'm Han 👋
 
 🌍 **Decoding the Earth's Pulse with AI**
@@ -13,5 +12,3 @@ Beyond urban heat, I'm exploring four connected directions:
 - ⛈️ **Extreme Weather:** Improving forecasts of severe convective rainfall.
 - 🌊 **Catastrophe Modeling:** Simulating natural disasters to better understand their impacts and risks.
 - 🌐 **Earth Systems at Scale:** Extending from urban microclimates to regional Earth system modeling.
-
-```
