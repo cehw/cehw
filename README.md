@@ -1,4 +1,4 @@
-![A pixel-art astronaut above Hong Kong’s skyline, a weather station network and offshore wind turbines](assets/hong-kong-weather.png)
+![A pixel-art astronaut overlooking Hong Kong’s weather stations and skyline beneath blue-to-red climate stripes](assets/hong-kong-heat.png)
 
 ## Hi, I'm Han 👋
 
