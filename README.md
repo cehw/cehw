@@ -1,14 +1,13 @@
 ## Hi, I'm Han 👋
 
-🌍 **Decoding the Earth's Pulse with AI**
+**Scientific machine learning for weather, climate and renewable energy.**
 
-I'm an applied machine learning researcher and Postdoctoral Researcher in Civil and Environmental Engineering (CIVL) at the Hong Kong University of Science and Technology (HKUST), working with Prof. Hui Su. My research connects AI with Earth and climate science to better understand our changing environment.
+I'm a Postdoctoral Researcher at the Hong Kong University of Science and Technology (HKUST), working with Prof. Hui Su.
 
-Currently, I'm listening to the **pulse of cities**. By fusing multimodal data with graph neural networks, I map the evolving thermal patterns of our streets in real time.
+My research started with urban climate and now extends to wind power forecasting and atmospheric modeling. I'm particularly interested in how we can learn from sparse observations, connect processes across scales, and build models that respect the underlying physics.
 
-Beyond urban heat, I'm exploring four connected directions:
+- 🌏 **Urban climate** — Graph neural networks and multimodal temperature forecasting.
+- 🌬️ **Wind & renewable energy** — Spatiotemporal modeling and wind power prediction.
+- 🌀 **Extreme events** — Generative modeling and catastrophe simulation.
 
-- 💨 **Urban Winds:** Modeling low-altitude wind fields to support urban aviation and energy applications.
-- ⛈️ **Extreme Weather:** Improving forecasts of severe convective rainfall.
-- 🌊 **Catastrophe Modeling:** Simulating natural disasters to better understand their impacts and risks.
-- 🌐 **Earth Systems at Scale:** Extending from urban microclimates to regional Earth system modeling.
+[Website](https://cehw.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=T-SLdgwAAAAJ) · [ORCID](https://orcid.org/0000-0001-9771-1324) · [Weather Playground](https://cehw.github.io/weather.html)
