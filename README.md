@@ -1,3 +1,5 @@
+![A pixel-art astronaut above Hong Kong’s skyline, a weather station network and offshore wind turbines](assets/hong-kong-weather.png)
+
 ## Hi, I'm Han 👋
 
 **Scientific machine learning for weather, climate and renewable energy.**
