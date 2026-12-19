@@ -12,8 +12,3 @@ Beyond urban heat, I'm exploring four connected directions:
 - ⛈️ **Extreme Weather:** Improving forecasts of severe convective rainfall.
 - 🌊 **Catastrophe Modeling:** Simulating natural disasters to better understand their impacts and risks.
 - 🌐 **Earth Systems at Scale:** Extending from urban microclimates to regional Earth system modeling.
-
-### Selected open-source contributions
-
-- [legoESM](https://github.com/climate-federation/legoESM/pull/2559) — I updated how the land surface model accounts for the Sun’s changing angle over each coupling interval, including at sunrise and sunset.
-- [HydroTuring](https://github.com/Flood-Lab/HydroTuring/pull/16) — I added a test that detects surface energy imbalances even when daytime and nighttime errors cancel out.
