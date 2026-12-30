@@ -2,10 +2,15 @@
 
 ## Hi, I'm Han 👋
 
-I'm a postdoctoral researcher at the Hong Kong University of Science and Technology (HKUST), working with Prof. Hui Su.
+**Scientific machine learning for weather, climate and renewable energy.**
 
-**Why do some neighbourhoods get hotter than others during the same heatwave?** To explore that question, I combine weather observations with atmospheric physics and machine learning.
+I'm a postdoc at HKUST, working with Prof. Hui Su.
 
-- 🌡️ **Urban climate** — I examine how buildings and vegetation influence local air temperatures during extreme heat.
-- 🌏 **Atmospheric science** — I study how large-scale weather patterns affect local temperature, wind and rainfall.
-- 🧠 **AI for Science** — I use graph neural networks to forecast air temperature up to six hours ahead at 16 weather stations across Hong Kong.
+My research started with urban climate and now extends to wind power forecasting and atmospheric modeling. I'm particularly interested in how we can learn from sparse observations, connect processes across scales, and build models that respect the underlying physics.
+
+- 🌦️ **Nowcasting and short-term forecasting** — Combining observations and numerical simulations to predict weather at neighborhood and local scales.
+- 🏙️ **Urban climate** — Physics-based urban modeling in JAX.
+- 🌬️ **Wind & renewable energy** — Spatiotemporal modeling and wind power prediction.
+- 🌀 **Extreme events** — Generative modeling and catastrophe simulation.
+
+[Website](https://cehw.github.io/) · [Google Scholar](https://scholar.google.com/citations?user=T-SLdgwAAAAJ) · [ORCID](https://orcid.org/0000-0001-9771-1324) · [Weather Playground](https://cehw.github.io/weather.html)
